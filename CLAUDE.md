@@ -30,4 +30,4 @@ Screen reference: docs/prototype-screens.md
 - One small step at a time. Stop after each step so I can test and commit.
 - Explain new terms in plain words.
 - Remind me to commit and push after each working step.
-- Never put secrets in code or commit .env.local.
+- Never put secrets in code or commit .env.local.   
