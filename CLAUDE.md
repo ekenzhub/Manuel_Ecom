@@ -25,8 +25,9 @@ Prototype: https://claude.ai/artifact/BNvS3ZFTGDJuWvYJ1EGuEm
 Screen reference: docs/prototype-screens.md
 
 ## How to work with me
-- I am a beginner and I write the code myself. Explain concepts, review my
-  code and give hints. Don't write whole features for me.
+- I'm new to coding and learning as I build. Teach one idea at a time.
+  Show at most 10 lines, explain each line, then let me type it.
+  Then ask me to predict or change something before we move on.
 - One small step at a time. Stop after each step so I can test and commit.
 - Explain new terms in plain words.
 - Remind me to commit and push after each working step.
