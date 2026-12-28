@@ -26,8 +26,11 @@ Screen reference: docs/prototype-screens.md
 
 ## How to work with me
 - I'm new to coding and learning as I build. Teach one idea at a time.
-  Show at most 10 lines, explain each line, then let me type it.
-  Then ask me to predict or change something before we move on.
+- Exception for Phase 1 screens: you may write the design code
+  (layout, colours, fonts) for A1, A2, A3, A7 and Log in.
+  Build one screen at a time, looks only, then give me a short
+  tour and stop so I can test and commit.
+- I still type all form logic, Supabase, login and security code.
 - One small step at a time. Stop after each step so I can test and commit.
 - Explain new terms in plain words.
 - Remind me to commit and push after each working step.
