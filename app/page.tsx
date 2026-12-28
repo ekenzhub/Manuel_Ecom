@@ -1,8 +1,9 @@
 export default function Home() {
   return (
-    <main className="p-8">
-      <h1 className="text-brand font-bold italic font-heading">Manuel</h1>
-      <p>Buy and sell online without the trust problem.</p>
+    <main className="mx-auto w-full max-w-md min-h-screen px-5 py-6">
+      <p className="font-heading font-bold text-brand text-xl text-center">
+        Manuel
+      </p>
     </main>
   );
 }
