@@ -28,6 +28,24 @@ export function PhoneIcon({ className }: IconProps) {
   );
 }
 
+export function CheckIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={className}>
+      <path d="M5 12l5 5L20 7" />
+    </svg>
+  );
+}
+
+// A filled green circle with a white tick, for "done" items in a checklist.
+export function DoneIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" role="img" aria-label="Done" className={className}>
+      <circle cx="12" cy="12" r="10" fill="var(--brand)" />
+      <path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 export function ShieldCheckIcon({ className }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={className}>
