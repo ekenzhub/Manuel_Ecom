@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PrimaryLink, SecondaryLink } from "@/components/button-link";
+import { PrimaryLink, SecondaryLink } from "@/components/buttons";
 import {
   BadgeIcon,
   BagIcon,

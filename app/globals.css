@@ -5,6 +5,8 @@
   --background: #f6f7f4; /* off-white page */
   --foreground: #10231b; /* ink: main text */
   --muted: #4b5b53; /* softer text */
+  --label: #2e3f37; /* form labels */
+  --field-muted: #eef2ef; /* fixed parts of inputs, e.g. +234 */
   --brand: #0b6e4f; /* green: buttons, links */
   --brand-dark: #08543c; /* green when hovered */
   --tint: #e3f1ea; /* light green boxes */
@@ -18,6 +20,8 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
+  --color-label: var(--label);
+  --color-field-muted: var(--field-muted);
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
   --color-tint: var(--tint);
