@@ -17,6 +17,11 @@ I develop on Windows with PowerShell.
 5. Disputes
 6. Buyer-started deals and records
 
+## Purchase protection 
+Escrow for Nigerian social commerce. Buyers pay into protection held by a
+licensed bank partner before the seller delivers. Sellers are paid when the
+buyer's delivery code is entered. If delivery fails, the buyer is refunded.
+
 ## Current phase
 Phase 1: seller sign-up. Screens A1, A2, A3, A7 and Log in.
 
