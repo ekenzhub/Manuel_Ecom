@@ -31,6 +31,8 @@ Screen reference: docs/prototype-screens.md
   Build one screen at a time, looks only, then give me a short
   tour and stop so I can test and commit.
 - I still type all form logic, Supabase, login and security code.
+  For that code, show at most 10 lines, explain each line, then
+  let me type it. Then ask me to predict or change something.
 - One small step at a time. Stop after each step so I can test and commit.
 - Explain new terms in plain words.
 - Remind me to commit and push after each working step.
