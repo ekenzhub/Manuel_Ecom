@@ -1,24 +1,32 @@
 @import "tailwindcss";
 
+/* Colours from the Manuel design (docs/prototype-screens.md) */
 :root {
-  --background: #f6f7f4;;
-  --foreground: #171717;
-  --brand: #0b6e4f;
+  --background: #f6f7f4; /* off-white page */
+  --foreground: #10231b; /* ink: main text */
+  --muted: #4b5b53; /* softer text */
+  --brand: #0b6e4f; /* green: buttons, links */
+  --brand-dark: #08543c; /* green when hovered */
+  --tint: #e3f1ea; /* light green boxes */
+  --amber-tint: #fdf0dc; /* light amber boxes */
+  --amber-ink: #7a4a06; /* text/icons on amber */
+  --line: #cbd6cf; /* input and button borders */
+  --card-line: #dce3de; /* card borders */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
   --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-tint: var(--tint);
+  --color-amber-tint: var(--amber-tint);
+  --color-amber-ink: var(--amber-ink);
+  --color-line: var(--line);
+  --color-card-line: var(--card-line);
   --font-sans: var(--font-inter);
   --font-heading: var(--font-space-grotesk);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
