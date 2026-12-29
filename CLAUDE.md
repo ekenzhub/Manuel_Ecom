@@ -42,3 +42,10 @@ Screen reference: docs/prototype-screens.md
 - Explain new terms in plain words.
 - Remind me to commit and push after each working step.
 - Never put secrets in code or commit .env.local.   
+
+## Decisions
+- Buyers have no separate sign-up page. They give their name and phone,
+  then confirm a code, when they pay or request a deal.
+- One account can both buy and sell. Seller details are kept separately.
+- Each deal has a delivery date. If it passes without delivery,
+  the buyer is refunded.
