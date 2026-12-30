@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PrimaryButton } from "@/components/buttons";
 import { PhoneField, TextField } from "@/components/fields";
 import { ScreenHeader } from "@/components/screen-header";
-
+import {sendCode} from "./action";
 export const metadata: Metadata = {
   title: "Create your seller account · Manuel",
 };
@@ -25,7 +25,7 @@ export default function SignupPage() {
       </div>
 
       {/* The form. flex-1 lets it fill the screen so the button sits at the bottom. */}
-      <form className="flex flex-1 flex-col gap-5">
+      <form action={sendCode} className="flex flex-1 flex-col gap-5">
         <div className="flex flex-col gap-3.5">
           <TextField label="Your full name" name="fullName" autoComplete="name" />
           <TextField
@@ -53,7 +53,7 @@ export default function SignupPage() {
 
         {/* Bottom: button and log in link */}
         <div className="mt-auto flex flex-col items-center gap-3.5">
-          <PrimaryButton>Send code</PrimaryButton>
+          <PrimaryButton type="submit">Send code</PrimaryButton>
           <p className="text-sm text-muted">
             Already have an account?{" "}
             <Link href="/login" className="font-semibold text-brand hover:text-brand-dark">
