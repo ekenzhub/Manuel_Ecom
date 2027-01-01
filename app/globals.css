@@ -14,6 +14,7 @@
   --amber-ink: #7a4a06; /* text/icons on amber */
   --line: #cbd6cf; /* input and button borders */
   --card-line: #dce3de; /* card borders */
+  --danger: #9a2b1e; /* errors, dispute buttons */
 }
 
 @theme inline {
@@ -29,6 +30,7 @@
   --color-amber-ink: var(--amber-ink);
   --color-line: var(--line);
   --color-card-line: var(--card-line);
+  --color-danger: var(--danger);
   --font-sans: var(--font-inter);
   --font-heading: var(--font-space-grotesk);
 }
